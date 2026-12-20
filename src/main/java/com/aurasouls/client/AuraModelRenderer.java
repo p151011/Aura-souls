@@ -98,8 +98,8 @@ public final class AuraModelRenderer {
     }
 
     private static void cosmic(PoseStack p, VertexConsumer v) {
-        ringTilted(p, v, 0.83F, 1.0F, 0.2F, 0.45F, 1F, 0.8F);
-        ringTilted(p, v, 0.72F, 1.0F, 0.68F, 0.2F, 0.55F, 1F);
+        ringTilted(p, v, 0.83F, 1.0F, 0.2F, 0.45F, 0.55F, 0.25F, 1F);
+        ringTilted(p, v, 0.72F, 1.0F, 0.68F, 0.2F, 0.2F, 0.55F, 1F);
         ring(p, v, 0.48F, 1.05F, 0.9F, 0.35F, 1F, 0.9F);
         helix(p, v, 0.58F, 0.25F, 1.95F, 1, 0.65F, 0.25F, 1F, 0.85F);
     }
