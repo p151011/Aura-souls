@@ -18,4 +18,5 @@ public class ModEffects {
     public static final RegistryObject<MobEffect> INFERNO = aura("inferno_aura", 0xFF3B16);
     public static final RegistryObject<MobEffect> NATURE = aura("nature_aura", 0x35D05A);
     public static final RegistryObject<MobEffect> COSMIC = aura("cosmic_aura", 0xB45CFF);
+    public static final RegistryObject<MobEffect> GOD = aura("god_aura", 0xFFF2B0);
 }

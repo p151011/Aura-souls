@@ -14,12 +14,28 @@ public class AuraParticles {
     public static void onPlayerTick(TickEvent.PlayerTickEvent event) {
         var player = event.player;
         if (event.phase != TickEvent.Phase.END || !player.level().isClientSide || player.tickCount % 2 != 0) return;
-        var level = player.level(); var random = player.getRandom();
+        var level = player.level();
+        var random = player.getRandom();
         double x = player.getX(), y = player.getY(), z = player.getZ();
-        for (int i = 0; i < 4; i++) {
-            double angle = random.nextDouble() * Math.PI * 2, radius = 0.45 + random.nextDouble() * 0.25;
-            double px = x + Math.cos(angle) * radius, pz = z + Math.sin(angle) * radius, py = y + 0.15 + random.nextDouble() * 1.65;
-            if (player.hasEffect(ModEffects.GOLDEN.get())) level.addParticle(ParticleTypes.END_ROD, px, py, pz, 0, 0.025, 0);
+
+        boolean god = player.hasEffect(ModEffects.GOD.get());
+        for (int i = 0; i < (god ? 12 : 4); i++) {
+            double angle = random.nextDouble() * Math.PI * 2;
+            double radius = 0.45 + random.nextDouble() * 0.25;
+            double px = x + Math.cos(angle) * radius;
+            double pz = z + Math.sin(angle) * radius;
+            double py = y + 0.15 + random.nextDouble() * 1.65;
+
+            if (god) {
+                switch (i % 6) {
+                    case 0 -> level.addParticle(ParticleTypes.END_ROD, px, py, pz, 0, 0.025, 0);
+                    case 1 -> level.addParticle(ParticleTypes.SOUL, px, py, pz, 0, 0.02, 0);
+                    case 2 -> level.addParticle(ParticleTypes.SNOWFLAKE, px, py, pz, 0, 0.015, 0);
+                    case 3 -> level.addParticle(ParticleTypes.FLAME, px, py, pz, 0, 0.025, 0);
+                    case 4 -> level.addParticle(ParticleTypes.HAPPY_VILLAGER, px, py, pz, 0, 0.02, 0);
+                    case 5 -> level.addParticle(ParticleTypes.PORTAL, px, py, pz, 0, 0.025, 0);
+                }
+            } else if (player.hasEffect(ModEffects.GOLDEN.get())) level.addParticle(ParticleTypes.END_ROD, px, py, pz, 0, 0.025, 0);
             else if (player.hasEffect(ModEffects.SHADOW.get())) level.addParticle(ParticleTypes.SOUL, px, py, pz, 0, 0.02, 0);
             else if (player.hasEffect(ModEffects.FROST.get())) level.addParticle(ParticleTypes.SNOWFLAKE, px, py, pz, 0, 0.015, 0);
             else if (player.hasEffect(ModEffects.INFERNO.get())) level.addParticle(ParticleTypes.FLAME, px, py, pz, 0, 0.025, 0);

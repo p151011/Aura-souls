@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "aurasouls:golden_aura_core"
+    },
+    {
+      "item": "aurasouls:shadow_aura_core"
+    },
+    {
+      "item": "aurasouls:frost_aura_core"
+    },
+    {
+      "item": "aurasouls:inferno_aura_core"
+    },
+    {
+      "item": "aurasouls:nature_aura_core"
+    },
+    {
+      "item": "aurasouls:cosmic_aura_core"
+    }
+  ],
+  "result": {
+    "item": "aurasouls:god_aura_core",
+    "count": 1
+  }
+}
