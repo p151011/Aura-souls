@@ -93,7 +93,7 @@ public final class AuraModelRenderer {
         for (int i = 0; i < 8; i++) {
             double a = Math.PI * 2 * i / 8.0;
             leaf(p, v, (float)Math.cos(a) * 0.62F, 0.75F + (i % 3) * 0.38F,
-                    (float)Math.sin(a) * 0.62F, 0.12F, 0.82F, 0.2F);
+                    (float)Math.sin(a) * 0.62F, 0.18F, 0.12F, 0.82F, 0.2F);
         }
     }
 
