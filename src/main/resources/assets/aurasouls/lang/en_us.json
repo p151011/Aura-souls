@@ -1,10 +1,8 @@
 {
-  "item": {
-    "aurasouls.golden_aura_core": "Golden Aura Core",
-    "aurasouls.shadow_aura_core": "Shadow Aura Core",
-    "aurasouls.frost_aura_core": "Frost Aura Core",
-    "aurasouls.inferno_aura_core": "Inferno Aura Core",
-    "aurasouls.nature_aura_core": "Nature Aura Core",
-    "aurasouls.cosmic_aura_core": "Cosmic Aura Core"
-  }
+  "item.aurasouls.golden_aura_core": "Golden Aura Core",
+  "item.aurasouls.shadow_aura_core": "Shadow Aura Core",
+  "item.aurasouls.frost_aura_core": "Frost Aura Core",
+  "item.aurasouls.inferno_aura_core": "Inferno Aura Core",
+  "item.aurasouls.nature_aura_core": "Nature Aura Core",
+  "item.aurasouls.cosmic_aura_core": "Cosmic Aura Core"
 }
